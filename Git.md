@@ -10,8 +10,9 @@ Danach einfach den Ordner in VSCode öffnen.
 
 ### 1. Stage changes
 Zum einchecken von Änderungen müssen die Änderungen zu erst 'gestaged' werden. Das geht über einen Klick auf das '+' Symbol neben dem File im VSCode Git View oder per cli:
-```
-git add . 
+``` bash
+git add .      # fügt alle Änderungen hinzu
+git add <file> # fügt nur Änderungen an dem file hinzu
 ```
 
 ### 2. commit
